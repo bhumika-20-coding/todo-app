@@ -1,0 +1,83 @@
+<div class="todo-container">
+
+  <h1 class="title">My Todo App</h1>
+
+  <!-- INPUT SECTION -->
+  <div class="input-box">
+
+    <input
+      type="text"
+      [(ngModel)]="title"
+      placeholder="Enter title"
+    />
+
+    <input
+      type="text"
+      [(ngModel)]="description"
+      placeholder="Enter description"
+    />
+
+    <!-- Add / Update Button -->
+    <button
+      *ngIf="editingIndex === -1"
+      (click)="addTodo()"
+    >
+      Add Todo
+    </button>
+
+    <button
+      *ngIf="editingIndex !== -1"
+      (click)="updateTodo()"
+      class="update-btn"
+    >
+      Update Todo
+    </button>
+
+  </div>
+
+  <!-- TODO LIST -->
+  <div class="todo-list">
+
+    <div
+      class="todo-card"
+      *ngFor="let todo of todos; let i = index"
+    >
+
+      <div class="todo-text">
+
+        <h3 [class.done]="todo.completed">
+          {{ todo.title }}
+        </h3>
+
+        <p [class.done]="todo.completed">
+          {{ todo.description }}
+        </p>
+
+      </div>
+
+     <!-- ACTION BUTTONS -->
+<div class="actions">
+
+  <button
+  class="complete"
+  [class.done-btn]="todo.completed"
+  (click)="toggleComplete(i)"
+>
+  {{ todo.completed ? 'Completed ✔' : 'Complete' }}
+</button>
+
+  <button class="edit" (click)="editTodo(i)">
+    Edit
+  </button>
+
+  <button class="delete" (click)="deleteTodo(i)">
+    Delete
+  </button>
+
+</div>
+
+    </div>
+
+  </div>
+
+</div>

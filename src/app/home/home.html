@@ -1,0 +1,10 @@
+<div class="home-container">
+  <h1>Welcome to Todo App </h1>
+
+  <p *ngIf="username">Hello, {{ username }} </p>
+  <p *ngIf="!username">Please login to manage your todos</p>
+
+  <button (click)="goToTodo()">
+    Go to Todo
+  </button>
+</div>

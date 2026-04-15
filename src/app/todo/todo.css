@@ -1,0 +1,151 @@
+.todo-container {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f9fafb;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* INPUT BOX */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-box input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.input-box input:focus {
+  border-color: #4f46e5;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+.update-btn {
+  background: #f59e0b;
+  color: white;
+}
+
+.input-box button {
+  background: #4f46e5;
+  color: white;
+}
+
+/* TODO LIST */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* TODO CARD */
+.todo-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+
+  transition: 0.2s;
+}
+
+.todo-card:hover {
+  transform: translateY(-2px);
+}
+
+/* TEXT */
+.todo-text h3 {
+  margin: 0;
+}
+
+.todo-text p {
+  margin: 5px 0 0;
+  color: #666;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+.complete {
+  background: #22c55e;
+  color: white;
+}
+
+.edit {
+  background: #3b82f6;
+  color: white;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+}
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.complete {
+  background: #22c55e;  
+  color: white;
+  transition: 0.3s;
+}
+
+.complete:hover {
+  background: #16a34a;
+}
+
+.done-btn {
+  background: #9ca3af !important;
+  color: white;
+}
